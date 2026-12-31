@@ -4,6 +4,28 @@ import math
 
 st.title("Sadam Calculator")
 
+st.markdown("""
+<style>
+.block-container {padding: 1rem 0.5rem;}
+div[data-testid="stHorizontalBlock"] {
+    flex-wrap: nowrap !important;
+    gap: 0.3rem !important;
+}
+div[data-testid="column"] {
+    min-width: 0 !important;
+    flex: 1 1 0 !important;
+}
+div.stButton > button {
+    height: 60px;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 0;
+    width: 100%;
+}
+</style>
+""", unsafe_allow_html=True)
+
+
 if "display" not in st.session_state:
     st.session_state.display = ""
 
