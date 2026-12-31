@@ -2,8 +2,6 @@ import streamlit as st
 
 import math
 
-st.title("Sadam Calculator")
-
 st.markdown("""
 <style>
 .block-container {padding: 1rem 0.5rem !important; max-width: 100% !important;}
