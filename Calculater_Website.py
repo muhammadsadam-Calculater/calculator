@@ -6,21 +6,25 @@ st.title("Sadam Calculator")
 
 st.markdown("""
 <style>
-.block-container {padding: 1rem 0.5rem;}
+.block-container {padding: 1rem 0.5rem !important; max-width: 100% !important;}
+h1 {font-size: 28px !important; text-align: center;}
 div[data-testid="stHorizontalBlock"] {
     flex-wrap: nowrap !important;
     gap: 0.3rem !important;
+    width: 100% !important;
 }
-div[data-testid="column"] {
+div[data-testid="column"], div[data-testid="stColumn"] {
+    width: 0 !important;
     min-width: 0 !important;
     flex: 1 1 0 !important;
 }
 div.stButton > button {
     height: 60px;
-    font-size: 18px;
+    font-size: 16px;
     font-weight: bold;
-    padding: 0;
-    width: 100%;
+    padding: 0 !important;
+    width: 100% !important;
+    min-width: 0 !important;
 }
 </style>
 """, unsafe_allow_html=True)
